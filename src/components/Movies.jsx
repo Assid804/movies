@@ -56,7 +56,7 @@ const Movies = () => {
       {/* Background Image */}
       <div className="absolute inset-0">
         <img
-          src="src/components/images/859126-poster-movie-film-movies-posters.jpg"
+          src="https://lab325.com/wp-content/uploads/2024/09/All-movies-in-one-place-1024x572.png"
           alt="Background"
           className="w-full h-full object-cover"
         />
